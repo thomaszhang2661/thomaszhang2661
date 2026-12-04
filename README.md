@@ -49,10 +49,3 @@ Quantized KV caches, prefix caching, and engine fast paths can return wrong answ
 - **Ph.D., Condensed Matter Physics**, Institute of Physics, Chinese Academy of Sciences · B.S. Physics, Lanzhou University
   Numerical methods for correlated electrons (LDA+Gutzwiller); prior industry work in computer vision, OCR, and recommendation systems
 
----
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=thomaszhang2661&show_icons=true&hide_border=true&count_private=false&theme=default" height="150"/>
-  &nbsp;
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=thomaszhang2661&hide_border=true" height="150"/>
-</p>
